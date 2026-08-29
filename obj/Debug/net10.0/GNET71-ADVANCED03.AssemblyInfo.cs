@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GNET71-ADVANCED03")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6242b128f9018f5c134cddc4539cffdbe84a1c5f")]
 [assembly: System.Reflection.AssemblyProductAttribute("GNET71-ADVANCED03")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GNET71-ADVANCED03")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
