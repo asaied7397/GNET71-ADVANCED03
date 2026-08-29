@@ -1,0 +1,15 @@
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/bin/Debug/net10.0/GNET71-ADVANCED03
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/bin/Debug/net10.0/GNET71-ADVANCED03.deps.json
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/bin/Debug/net10.0/GNET71-ADVANCED03.runtimeconfig.json
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/bin/Debug/net10.0/GNET71-ADVANCED03.dll
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/bin/Debug/net10.0/GNET71-ADVANCED03.pdb
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.AssemblyInfoInputs.cache
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.AssemblyInfo.cs
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.csproj.CoreCompileInputs.cache
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.sourcelink.json
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.dll
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/refint/GNET71-ADVANCED03.dll
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.pdb
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/GNET71-ADVANCED03.genruntimeconfig.cache
+/Users/ahmedsaied/Desktop/Dev/dot-net/assignments/GNET71-ADVANCED03/obj/Debug/net10.0/ref/GNET71-ADVANCED03.dll
